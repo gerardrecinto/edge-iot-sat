@@ -4,7 +4,7 @@ Store-and-forward messaging for a device behind an unreliable, high-latency link
 
 **Live demo:** https://gerardrecinto.github.io/edge-iot-sat-lab/ shows a recorded run: 70 messages across a 2.6 second outage, the SOS message jumping the queue, and a GPS track rebuilt from NMEA sentences, including the corrupted ones that were rejected.
 
-Personal learning project. There is no real radio, modem or satellite: the link is a TCP proxy that adds latency and cuts connections. The MQTT broker ([mochi-mqtt](https://github.com/mochi-mqtt/server)) and client ([Eclipse Paho](https://pkg.go.dev/github.com/eclipse/paho.mqtt.golang)) are real and talk over loopback TCP.
+There is no real radio, modem or satellite: the link is a TCP proxy that adds latency and cuts connections. The MQTT broker ([mochi-mqtt](https://github.com/mochi-mqtt/server)) and client ([Eclipse Paho](https://pkg.go.dev/github.com/eclipse/paho.mqtt.golang)) are real and talk over loopback TCP.
 
 ## Pieces
 
